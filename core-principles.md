@@ -22,8 +22,18 @@
 
 11. Context: Reset context periodically
 
-12. Quality: When quality degrades summarize the current chat and restart the conversation
+12. Quality: When quality degrades compact the current chat and restart the conversation
 
-13. When mistake: Delete and recreate chats
+13. When mistake: Delete and recreate the chat with the compacted chat
 
 14. Refresh: Sometimes refresh objectives in a clear way to stay aligned
+
+15. Rules: When a phrase is repeated, then create a rule to avoid repeating yourself
+
+16. Workflow: When a task is repeated, a workflow can be created in an .md file for subsequent tasks
+
+17. Priority: When priority is necessary, tasks must be ranked
+
+18. Planning: When the AI ​is planning a task, ask to write it in a .md file to save the steps
+
+19. Git commits: Copy the previous commits format to delegate incoming commits
